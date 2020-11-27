@@ -2,7 +2,7 @@
 
 ***Note: the terms*** *websites, application, app, and software* ***will be used interchangeably here to describe this EMDR light bar resource.***
 
-This app will work on any Internet enabled device on any modern web browser. The clinician can use it by going to the URL [http://emdr.epizy.com](http://emdr.epizy.com/) and then sharing their screen with their client. Theoretically, any video-conferencing software will work although, the following have been tested:
+This app will work on any Internet enabled device on any modern web browser. The clinician can use it by going to the URL [https://emdr.epizy.com](https://emdr.epizy.com/) and then sharing their screen with their client. Theoretically, any video-conferencing software will work although, the following have been tested:
 
 - Zoom
 
